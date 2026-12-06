@@ -145,14 +145,16 @@ function updateQuote(){
 let total=1200,items=["Core custom website (up to 5 pages): $1,200"],app=false;
 const opts=[["optCalc",1000,"Interactive calculator",true],["optBooking",350,"Appointment booking and lead alerts",false],["optPortal",1200,"Customer portal / intake workflow",true],["optCopy",250,"Sales copywriting",false]];
 opts.forEach(([id,cost,label,isApp])=>{if(document.getElementById(id).checked){total+=cost;items.push(label+": +$"+cost.toLocaleString());if(isApp)app=true;}});
+const customAssistant=document.getElementById("optAssistant").checked;
+if(customAssistant)items.push("AI receptionist integration: custom scope; provider and usage fees not included");
 const deposit=Math.round(total/2);
 document.getElementById("totalOut").textContent="$"+total.toLocaleString();
 document.getElementById("depositOut").textContent="$"+deposit.toLocaleString();
 document.getElementById("timelineOut").textContent=app?"7–14 days":"5–7 days";
 const subject=encodeURIComponent("DAEMON STUDIO Project Inquiry — $"+total.toLocaleString());
-const body=encodeURIComponent("Hello DAEMON STUDIO,\n\nI'd like to discuss a project with this preliminary scope:\n"+items.map(x=>"• "+x).join("\n")+"\n\nEstimated total: $"+total.toLocaleString()+"\nIllustrative deposit: $"+deposit.toLocaleString()+"\n\nBusiness name:\nWebsite / industry:\nProject goals:\nPreferred timeline:\nBest contact number:\n");
+const body=encodeURIComponent("Hello DAEMON STUDIO,\n\nI'd like to discuss a project with this preliminary scope:\n"+items.map(x=>"• "+x).join("\n")+"\n\nEstimated total for priced items: $"+total.toLocaleString()+"\nIllustrative deposit on priced items: $"+deposit.toLocaleString()+"\nAI receptionist integration: "+(customAssistant?"Please scope FAQ, appointment scheduling, and voice/call integration.":"Not selected")+"\n\nBusiness name:\nWebsite / industry:\nProject goals:\nPreferred timeline:\nBest contact number:\n");
 document.getElementById("quoteBtn").href="mailto:daemonengineeringsolutions@gmail.com?subject="+subject+"&body="+body;
 }
-["optCalc","optBooking","optPortal","optCopy"].forEach(id=>document.getElementById(id).addEventListener("change",updateQuote));updateQuote();
+["optCalc","optBooking","optPortal","optCopy","optAssistant"].forEach(id=>document.getElementById(id).addEventListener("change",updateQuote));updateQuote();
 </script>
 </body></html>
