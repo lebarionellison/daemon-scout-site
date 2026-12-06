@@ -1,160 +1,151 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080d18">
-<meta name="description" content="Daemon Scout by Daemon Engineering Solutions provides AI-powered lead generation and prospect research for digital marketing agencies. Get researched prospects, fit reasoning, source links, opportunity angles, and personalized outreach drafts.">
+<meta name="theme-color" content="#04070d">
+<meta name="description" content="DAEMON STUDIO designs and engineers custom websites, interactive quote calculators, web applications, and client portals for businesses in the CSRA and beyond.">
 <meta name="author" content="Daemon Engineering Solutions">
-<title>Daemon Scout | AI-Powered Lead Generation &amp; Prospect Research</title>
+<title>DAEMON STUDIO — Web Engineering, Interactive Calculators &amp; Web Apps</title>
 <style>
-:root{color-scheme:dark;--bg:#080d18;--panel:#101a2a;--line:#24334a;--text:#f4f7ff;--muted:#a7b5c9;--cyan:#6ce9ef;--blue:#8aa8ff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 80% 0%,#142b43 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:inherit}
-.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 0;border-bottom:1px solid #ffffff12}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.4px}
-.logo{display:grid;place-items:center;width:39px;height:39px;border:1px solid #6ce9ef88;border-radius:12px;color:var(--cyan);font-weight:900}
-.navlink{color:var(--muted);text-decoration:none;font-size:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:10px;text-decoration:none;font-weight:750;border:1px solid transparent;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}
-.primary{background:var(--cyan);color:#061018}
-.secondary{border-color:#40516a;background:#ffffff06}
-.hero{padding:86px 0 72px;display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center}
-.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
-h1{font-size:clamp(42px,5.7vw,68px);line-height:1.04;letter-spacing:-3px;margin:20px 0}
-h1 span{color:var(--cyan)}
-.lead{font-size:18px;color:var(--muted);max-width:600px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin:27px 0 18px}
-.small{font-size:13px;color:var(--muted)}
-.preview{padding:24px;background:linear-gradient(150deg,#15243a,#0d1422);border:1px solid #31425b;border-radius:19px;box-shadow:0 28px 90px #0005}
-.previewtop{display:flex;justify-content:space-between;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line);font-size:13px}
-.status{color:var(--cyan)}
-.preview h3{margin:21px 0 6px;font-size:18px}
-.preview p{color:var(--muted);font-size:13px;margin:0 0 17px}
-.leadrow{padding:15px 0;border-top:1px solid #ffffff12}
-.leadrow strong{display:block;font-size:14px}
-.leadrow span{font-size:12px;color:var(--muted)}
-.tag{display:inline-block;margin-top:8px;padding:3px 8px;border-radius:6px;background:#6ce9ef12;color:var(--cyan);font-size:11px}
-.note{font-size:11px;color:#8291a8;margin-top:17px}
-section{padding:65px 0;border-top:1px solid #ffffff12}
-.sectionhead{max-width:690px;margin-bottom:30px}
-h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-1.4px;margin:13px 0}
-.sectionhead p,.card p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{padding:23px;border:1px solid var(--line);border-radius:14px;background:#ffffff04}
-.card .num{color:var(--cyan);font-weight:850;font-size:13px;letter-spacing:1px}
-.card h3{margin:12px 0 6px;font-size:18px}
-.card p{margin:0;font-size:14px}
-.deliver{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.item{padding:15px;border:1px solid var(--line);border-radius:11px;background:#ffffff04}
-.item b{display:block;margin-bottom:3px}
-.item span{font-size:13px;color:var(--muted)}
-.check{color:var(--cyan);margin-right:8px}
-.offer{padding:34px;border:1px solid #527f91;border-radius:18px;background:linear-gradient(130deg,#132a3b,#101827);display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px}
-.offer p{color:var(--muted);max-width:650px}
-details{border-bottom:1px solid var(--line);padding:17px 0}
-summary{font-weight:700;cursor:pointer}
-details p{color:var(--muted);margin-bottom:0}
-footer{padding:32px 0;color:var(--muted);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid{grid-template-columns:1fr}.deliver{grid-template-columns:1fr}.offer{grid-template-columns:1fr;padding:25px}h1{letter-spacing:-2px}.wrap{width:min(100% - 30px,1080px)}}
+:root{color-scheme:dark;--bg:#04070d;--panel:#080e1a;--line:#132a42;--text:#e2e8f0;--muted:#94a3b8;--cyan:#00f0ff;--lime:#39ff14}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#0d2638 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--cyan);text-decoration:none}.container{width:min(1140px,calc(100% - 40px));margin:auto}
+.top{background:#07111d;border-bottom:1px solid var(--line);text-align:center;padding:9px 16px;font:12px ui-monospace,monospace;color:#cbd5e1}.top b{color:var(--lime)}
+header{position:sticky;top:0;z-index:20;background:#04070df2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:15px 0}.brand{display:flex;align-items:center;gap:10px;color:white;font-weight:900;letter-spacing:.1em}.mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--cyan);color:var(--cyan);font-weight:900;box-shadow:0 0 18px #00f0ff22}.links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:13px}.links a{color:#cbd5e1}.links a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:5px;font-weight:850;border:1px solid transparent;cursor:pointer}.cyan{background:var(--cyan);color:#04070d}.lime{background:var(--lime);color:#04070d}.outline{border-color:#1e3a5f;color:var(--text);background:#ffffff05}
+section{padding:72px 0;border-bottom:1px solid #132a4280}.hero{padding:78px 0 62px}.eyebrow{display:block;color:var(--lime);font:12px ui-monospace,monospace;letter-spacing:.15em;text-transform:uppercase;margin-bottom:12px}h1{font-size:clamp(38px,5.5vw,64px);line-height:1.06;letter-spacing:-.04em;margin:0 0 18px;color:white}h1 span{color:var(--cyan)}h2{font-size:clamp(28px,4vw,40px);line-height:1.14;letter-spacing:-.03em;color:white;margin:0 0 14px}h3{color:white;margin:8px 0}.lead{font-size:18px;color:var(--muted);max-width:780px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 32px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.terminal{background:linear-gradient(145deg,#0c1a2a,#060b14);border:1px solid #1e3a5f;border-radius:10px;padding:24px;box-shadow:0 25px 70px #0008}.terminal-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;font:12px ui-monospace,monospace;color:var(--cyan)}.terminal pre{white-space:pre-wrap;color:#b8c9da;font:13px/1.8 ui-monospace,monospace}.terminal .ok{color:var(--lime)}.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.proof div{border:1px solid var(--line);border-left:3px solid var(--cyan);padding:14px;background:#080e1a}.proof b{display:block;color:var(--lime);font:800 20px ui-monospace,monospace}.proof span{font-size:12px;color:var(--muted)}
+.section-head{max-width:780px;margin-bottom:28px}.section-head p,.card p{color:var(--muted)}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--cyan);padding:23px;border-radius:7px}.card.lime-top{border-top-color:var(--lime)}.card p{font-size:14px;margin-bottom:0}.num{font:12px ui-monospace,monospace;color:var(--lime)}
+.playground,.estimator{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:8px;padding:26px;margin-top:24px}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.tab{background:#04070d;color:#cbd5e1;border:1px solid #1e3a5f;padding:9px 14px;border-radius:4px;cursor:pointer}.tab.active{background:var(--cyan);color:#04070d;font-weight:800}.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.control{margin:16px 0}.control label{display:flex;justify-content:space-between;font-size:14px;font-weight:700}.control output{color:var(--lime);font-family:ui-monospace,monospace}input[type=range]{width:100%;accent-color:var(--cyan)}select{background:#04070d;color:white;border:1px solid #1e3a5f;padding:10px;width:100%;border-radius:4px}.result{background:#04070d;border:1px solid #1e3a5f;border-top:3px solid var(--lime);padding:22px;border-radius:7px}.result strong{font:900 clamp(25px,4vw,36px) ui-monospace,monospace;color:var(--lime)}.fine{font-size:12px;color:#8294a9}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:18px}.showcase .card{padding:0;overflow:hidden}.mock{padding:24px;background:linear-gradient(135deg,#10243a,#04070d);border-bottom:1px solid var(--line);min-height:155px}.mock small{font:11px ui-monospace,monospace;color:var(--cyan)}.showcopy{padding:20px}.showcopy p{color:var(--muted);font-size:14px}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price{font:900 30px ui-monospace,monospace;color:var(--cyan);margin:12px 0 3px}.sub{color:var(--muted);font-size:12px}.features{padding-left:18px;color:#cbd5e1;font-size:14px}.features li{margin:7px 0}.features li::marker{color:var(--lime)}
+.option{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.option label{display:flex;gap:10px;align-items:center}.option input{accent-color:var(--cyan);width:17px;height:17px}.estimate-total{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.estimate-total div{background:#04070d;padding:14px;border:1px solid var(--line)}.estimate-total span{display:block;color:var(--muted);font-size:12px}.estimate-total b{font:800 22px ui-monospace,monospace;color:var(--lime)}
+.process{counter-reset:step}.process .card{position:relative}.faq details{border-bottom:1px solid var(--line);padding:16px 0}.faq summary{cursor:pointer;font-weight:750;color:white}.faq p{color:var(--muted);margin-bottom:0}
+footer{padding:32px 0;color:var(--muted);font-size:13px}footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.proof{grid-template-columns:repeat(2,1fr)}.packages,.grid3{grid-template-columns:1fr}.links{gap:10px}}@media(max-width:600px){.container{width:calc(100% - 28px)}nav{align-items:flex-start;flex-direction:column}.links{font-size:12px}.demo-grid,.showcase{grid-template-columns:1fr}.estimate-total{grid-template-columns:1fr}section{padding:54px 0}.hero{padding:54px 0}.grid4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="wrap">
-<nav>
-<a class="brand" href="#" aria-label="Daemon Scout home" style="text-decoration:none"><span class="logo">DS</span><span>DAEMON SCOUT</span></a>
-<a class="navlink" href="#process">How it works</a>
-<a class="btn secondary" href="mailto:barry.ellison@comcast.net?subject=Daemon%20Scout%2025-Lead%20Pilot">Request a pilot ↗</a>
-</nav>
-</header>
-
+<div class="top">[ DAEMON ENGINEERING SOLUTIONS ] <b>DAEMON STUDIO ONLINE</b> · CUSTOM WEB &amp; APPLICATION ENGINEERING · CSRA + REMOTE</div>
+<header><nav class="container">
+<a class="brand" href="#" aria-label="DAEMON STUDIO home"><span class="mark">DS</span> DAEMON STUDIO</a>
+<div class="links"><a href="#capabilities">Capabilities</a><a href="#playground">Live Playground</a><a href="#work">Featured Builds</a><a href="#pricing">Pricing</a><a class="btn cyan" href="#quote">Request a Quote ↗</a></div>
+</nav></header>
 <main>
-<div class="wrap hero">
-<div>
-<div class="eyebrow"><span class="dot"></span> Prospect Research &amp; Qualification</div>
-<h1>AI-Powered Lead Generation <span>&amp; Prospect Research</span></h1>
-<p class="lead">Find better-fit prospects. Start more relevant sales conversations. Spend less time searching and more time building relationships. Get 25 researched prospects matched to your digital marketing agency, with evidence explaining why each one may fit.</p>
-<div class="actions">
-<a class="btn primary" href="mailto:barry.ellison@comcast.net?subject=Daemon%20Scout%2025-Lead%20Pilot&amp;body=Hi%2C%20I%27m%20interested%20in%20the%20Daemon%20Scout%2025-lead%20pilot.%0A%0AMy%20agency%20website%3A%20%0AIdeal%20clients%3A%20%0ATarget%20market%3A%20">Request Your 25-Lead Pilot ↗</a>
-<a class="btn secondary" href="#deliverables">See what you get</a>
-</div>
-<div class="small">A focused research service for agencies. You review and approve outreach before sending.</div>
-</div>
-<div class="preview">
-<div class="previewtop"><strong>YOUR PROSPECT BRIEF</strong><span class="status">● Example format</span></div>
-<h3>A clearer reason to reach out.</h3>
-<p>An illustrative preview of the information a prospect brief can contain.</p>
-<div class="leadrow"><strong>01 / Example: Growing service business</strong><span>Potential fit · Illustrative example, not a verified lead</span><div class="tag">Fit rationale + source links</div></div>
-<div class="leadrow"><strong>Opportunity angle</strong><span>A possible service gap or growth signal to investigate before outreach.</span></div>
-<div class="leadrow"><strong>Personalized first-touch draft</strong><span>A relevant opening for human review—not a generic mass email.</span></div>
-<div class="note">Examples are illustrative. Actual findings depend on the research available for each prospect.</div>
-</div>
-</div>
+<section class="hero"><div class="container hero-grid">
+<div><span class="eyebrow">Full-stack web &amp; app engineering · Augusta / Waynesboro / Remote</span>
+<h1>Digital products engineered to <span>work harder.</span></h1>
+<p class="lead">DAEMON STUDIO designs and builds custom websites, interactive quote calculators, business applications, and client portals. Clear conversion paths, useful product logic, and maintainable engineering—without bloated templates.</p>
+<div class="actions"><a class="btn cyan" href="#quote">Start Your Project ↗</a><a class="btn outline" href="#playground">Test the Interactive Playground</a></div>
+<p class="fine">A digital engineering studio from Daemon Engineering Solutions. Project scope, delivery schedule, and pricing are confirmed before work begins.</p></div>
+<div class="terminal"><div class="terminal-head"><span>STUDIO / BUILD PIPELINE</span><span>● CONCEPT PREVIEW</span></div>
+<pre><span class="ok">01</span>  DISCOVERY &amp; CONVERSION MAP
+    └─ Offer · audience · user journey
 
-<section id="deliverables">
-<div class="wrap">
-<div class="sectionhead"><div class="eyebrow">The deliverable</div><h2>25 prospects. More context. A better starting point.</h2><p>Not just a list of names. Each prospect is researched against the audience and criteria you provide.</p></div>
-<div class="deliver">
-<div class="item"><b><span class="check">✓</span>25 researched prospects</b><span>Businesses selected against your agreed target profile.</span></div>
-<div class="item"><b><span class="check">✓</span>Fit rationale</b><span>Why each business may be relevant to your agency.</span></div>
-<div class="item"><b><span class="check">✓</span>Evidence and source links</b><span>Review the public information behind the research.</span></div>
-<div class="item"><b><span class="check">✓</span>Opportunity angles</b><span>Potential business needs or conversation starters to investigate.</span></div>
-<div class="item"><b><span class="check">✓</span>Contact-status labels</b><span>Distinguish sourced contact details from details not verified.</span></div>
-<div class="item"><b><span class="check">✓</span>Personalized outreach drafts</b><span>Relevant first-touch messages for your review and editing.</span></div>
-</div>
-</div>
-</section>
+<span class="ok">02</span>  INTERACTIVE PRODUCT LOGIC
+    └─ Calculators · configurators · portals
 
-<section id="process">
-<div class="wrap">
-<div class="sectionhead"><div class="eyebrow">A simple process</div><h2>From target audience to actionable research.</h2></div>
-<div class="grid">
-<div class="card"><div class="num">STEP 01</div><h3>Define your ideal client</h3><p>Tell us your services, target industries, geography, business size, and the clients you want to win.</p></div>
-<div class="card"><div class="num">STEP 02</div><h3>Research and qualify</h3><p>We review public business information, assess fit against your criteria, and document supporting sources.</p></div>
-<div class="card"><div class="num">STEP 03</div><h3>Review and reach out</h3><p>Receive prospect briefs and tailored outreach drafts. You decide which prospects to contact and when.</p></div>
-</div>
-</div>
-</section>
+<span class="ok">03</span>  EDGE &amp; SECURITY REVIEW
+    └─ Performance · forms · access controls
 
-<section>
-<div class="wrap">
-<div class="sectionhead"><div class="eyebrow">Why Daemon Scout</div><h2>Research built around your agency—not a generic database.</h2></div>
-<div class="grid">
-<div class="card"><h3>Context over volume</h3><p>Focus on a defined set of prospects with a reason they may fit, instead of an unexplained list.</p></div>
-<div class="card"><h3>Evidence you can inspect</h3><p>Source links help you review the public signals and judge whether the opportunity is worth pursuing.</p></div>
-<div class="card"><h3>Outreach with a purpose</h3><p>Use researched context to start more relevant conversations. Messages are drafts, not automatic sends.</p></div>
-</div>
-<p class="small" style="margin-top:20px">Research may use AI-assisted tools, with findings reviewed against available source material. Contact availability and verification vary by prospect. We do not guarantee replies, appointments, or sales.</p>
-</div>
-</section>
+<span class="ok">04</span>  LAUNCH &amp; HANDOFF
+    └─ Hosting · analytics · lead routing
 
-<section id="pilot">
-<div class="wrap">
-<div class="offer">
-<div><div class="eyebrow">Start with a focused pilot</div><h2>See the research before scaling up.</h2><p>Request a 25-prospect pilot for your digital marketing agency. Share your ideal client profile, and we'll discuss the scope, delivery format, and price before work begins.</p><div class="small">No subscription required to request a pilot. Pricing and scope confirmed before work begins.</div></div>
-<a class="btn primary" href="mailto:barry.ellison@comcast.net?subject=Daemon%20Scout%2025-Lead%20Pilot&amp;body=Hi%2C%20I%27d%20like%20to%20discuss%20a%20Daemon%20Scout%20pilot.%0A%0AAgency%20name%3A%20%0AWebsite%3A%20%0ATarget%20clients%3A%20%0ATarget%20industries%3A%20%0ATarget%20geography%3A%20">Request My Pilot ↗</a>
+<span class="ok">STATUS:</span> HUMAN-REVIEWED DELIVERY</pre></div>
 </div>
-</div>
-</section>
-
-<section id="faq">
-<div class="wrap">
-<div class="sectionhead"><div class="eyebrow">Questions</div><h2>What to know before getting started.</h2></div>
-<details><summary>Who is Daemon Scout for?</summary><p>Our initial focus is digital marketing agencies looking for better-fit businesses to approach about their services.</p></details>
-<details><summary>What do I need to provide?</summary><p>Your website, services, ideal client profile, target industries or locations, and any exclusions or qualification criteria.</p></details>
-<details><summary>Are contact details guaranteed to be verified?</summary><p>No. We label contact information according to the evidence available. We distinguish sourced public channels from details that could not be independently confirmed.</p></details>
-<details><summary>Does Daemon Scout send emails automatically?</summary><p>No. Outreach drafts are provided for your review. You remain in control of approval and sending.</p></details>
-<details><summary>How much does the pilot cost?</summary><p>Contact us to discuss the scope and price. We will confirm pricing before starting any paid research.</p></details>
-</div>
-</section>
+<div class="container proof">
+<div><b>Custom</b><span>Design and application logic</span></div><div><b>Mobile-first</b><span>Responsive across screen sizes</span></div><div><b>Clear scope</b><span>Pricing confirmed before kickoff</span></div><div><b>Edge-ready</b><span>Cloudflare deployment available</span></div>
+</div></section>
+<section id="capabilities"><div class="container"><div class="section-head"><span class="eyebrow">End-to-end digital product capabilities</span><h2>From first impression to working application.</h2><p>Build a site that explains your value, helps customers make decisions, and routes qualified inquiries to your team.</p></div>
+<div class="grid4">
+<div class="card"><span class="num">01 · WEB DESIGN</span><h3>Conversion-first websites</h3><p>Responsive business websites with clear messaging, service pages, calls to action, and practical content structure.</p></div>
+<div class="card lime-top"><span class="num">02 · INTERACTIVE APPS</span><h3>Quote &amp; ROI calculators</h3><p>Custom sliders, option selectors, configurators, and estimate tools built around your actual pricing rules.</p></div>
+<div class="card"><span class="num">03 · CLIENT WORKFLOWS</span><h3>Portals &amp; intake</h3><p>Customer dashboards, intake forms, workflow interfaces, and integrations scoped to your privacy and security requirements.</p></div>
+<div class="card lime-top"><span class="num">04 · SEARCH &amp; EDGE</span><h3>SEO &amp; edge delivery</h3><p>Technical SEO foundations, structured content, analytics setup, SSL, CDN, and Cloudflare hosting options.</p></div>
+</div><p class="fine" style="margin-top:18px">Healthcare-related projects require a separately scoped compliance review and appropriate agreements and infrastructure. No HIPAA compliance, certification, or zero-disk handling is implied by this general service description.</p>
+</div></section>
+<section id="playground"><div class="container"><div class="section-head"><span class="eyebrow">Try-before-you-buy playground</span><h2>Explore an interactive estimate concept.</h2><p>These are illustrative calculators demonstrating how a tailored pricing experience can work. Example values are not vendor quotes or professional estimates.</p></div>
+<div class="playground"><div class="tabs"><button class="tab active" data-ind="contractor">Contractors</button><button class="tab" data-ind="clinic">Clinic membership</button><button class="tab" data-ind="legal">Professional services</button></div>
+<div class="demo-grid"><div>
+<div class="control"><label id="sliderTitle" for="scale">Project size <output id="scaleVal">2,200 sq ft</output></label><input id="scale" type="range" min="800" max="5000" step="100" value="2200"></div>
+<div class="control"><label for="tier">Service tier</label><select id="tier"><option value="0">Standard</option><option value="1" selected>Enhanced</option><option value="2">Premium</option></select></div>
+</div><div class="result"><span class="eyebrow" id="resultLabel">Illustrative estimate range</span><strong id="resultValue">$9,680–$11,422</strong><p id="resultNote" class="fine">Example calculation only. Actual pricing depends on site conditions and provider scope.</p></div></div></div>
+</div></section>
+<section id="work"><div class="container"><div class="section-head"><span class="eyebrow">Featured builds</span><h2>Interactive systems from the Daemon engineering portfolio.</h2><p>Selected product work demonstrating configurator, governance, and application engineering capabilities.</p></div>
+<div class="showcase">
+<article class="card"><div class="mock"><small>CASE STUDY 01 · CONFIGURATOR</small><h3>DAEMON RACKS</h3><p class="fine">Virtual server rack planning concept</p></div><div class="showcopy"><h3>Hardware configuration experience</h3><p>Interactive rack configuration concept for selecting components and reviewing a proposed build. Capabilities should be assessed on the live application.</p><a href="https://daemon-engineering-solutions.lebarionellison.workers.dev/racks.html" target="_blank" rel="noopener">Explore DAEMON RACKS ↗</a></div></article>
+<article class="card lime-top"><div class="mock"><small>CASE STUDY 02 · GOVERNANCE</small><h3>DAEMON ACE</h3><p class="fine">Pre-flight security and delivery control plane</p></div><div class="showcopy"><h3>AI infrastructure pre-flight</h3><p>DAEMON ACE is a developing governance and DevSecOps product focused on policy checks, reviewable remediation proposals, and traceable delivery evidence.</p><a href="https://daemon-engineering-solutions.lebarionellison.workers.dev/daemon-ace.html" target="_blank" rel="noopener">Explore DAEMON ACE ↗</a></div></article>
+</div></div></section>
+<section id="process"><div class="container"><div class="section-head"><span class="eyebrow">Our engineering process</span><h2>Structured delivery. No mystery handoffs.</h2></div><div class="grid4 process">
+<div class="card"><span class="num">01 · DISCOVERY</span><h3>Scope &amp; wireframe</h3><p>Define the offer, target audience, required pages, content, and conversion path.</p></div>
+<div class="card"><span class="num">02 · ENGINEERING</span><h3>Build the experience</h3><p>Implement responsive UI, interactive logic, integrations, and accessible interactions.</p></div>
+<div class="card"><span class="num">03 · REVIEW</span><h3>Test &amp; harden</h3><p>Review mobile behavior, forms, performance, security basics, and user journeys.</p></div>
+<div class="card"><span class="num">04 · DELIVERY</span><h3>Launch &amp; handoff</h3><p>Deploy after approval, connect agreed lead routes, and provide a handoff summary.</p></div>
+</div></div></section>
+<section id="pricing"><div class="container"><div class="section-head"><span class="eyebrow">Transparent starting packages</span><h2>Choose a starting point. Scope the details together.</h2><p>These are proposed studio package prices from the supplied draft. Hosting, third-party services, content volume, and custom integrations are subject to written scope.</p></div>
+<div class="packages">
+<div class="card"><span class="num">TIER 01 · LOCAL BUSINESS</span><h3>Business Website</h3><div class="price">$1,200</div><span class="sub">+ $99/mo managed hosting &amp; maintenance option</span><ul class="features"><li>Up to 5 responsive pages</li><li>Click-to-call and inquiry form</li><li>Local SEO foundation</li><li>Launch target: 5–7 business days after content approval</li></ul><a class="btn outline" href="#quote">Select Website Build</a></div>
+<div class="card lime-top"><span class="num">TIER 02 · LEAD ENGINE</span><h3>Website + Calculator</h3><div class="price">$2,200</div><span class="sub">+ $149/mo managed hosting &amp; updates option</span><ul class="features"><li>Everything in Tier 01</li><li>Custom interactive quote calculator</li><li>Option toggles and estimate summary</li><li>Booking or CRM routing scope</li><li>Launch target: 7–10 business days after approvals</li></ul><a class="btn lime" href="#quote">Select Lead Engine</a></div>
+<div class="card"><span class="num">TIER 03 · CUSTOM APP</span><h3>Web Application</h3><div class="price">$3,500+</div><span class="sub">+ $199/mo infrastructure &amp; maintenance option</span><ul class="features"><li>Custom portals and dashboards</li><li>Workflow and API integrations</li><li>Security and privacy requirements review</li><li>Milestone schedule: typically scoped at 2–4 weeks</li></ul><a class="btn outline" href="#quote">Scope Custom App</a></div>
+</div><p class="fine" style="margin-top:18px">Draft payment structure: 50% deposit to begin and 50% at launch, subject to the final written agreement. Package prices and timelines are proposed starting points, not a binding quote.</p>
+</div></section>
+<section id="quote"><div class="container"><div class="section-head"><span class="eyebrow">Interactive project estimator</span><h2>Build a project scope and request a quote.</h2><p>Select the components you need. The estimator creates an inquiry draft for you to review before sending.</p></div>
+<div class="estimator">
+<div class="option"><label><input type="checkbox" id="optCalc"> Custom interactive quote / pricing calculator</label><b>+$1,000</b></div>
+<div class="option"><label><input type="checkbox" id="optBooking"> Appointment booking &amp; lead alerts</label><b>+$350</b></div>
+<div class="option"><label><input type="checkbox" id="optPortal"> Customer portal / intake workflow</label><b>+$1,200</b></div>
+<div class="option"><label><input type="checkbox" id="optCopy"> Sales copywriting &amp; service descriptions</label><b>+$250</b></div>
+<div class="estimate-total"><div><span>Estimated project total</span><b id="totalOut">$1,200</b></div><div><span>Illustrative 50% deposit</span><b id="depositOut">$600</b></div><div><span>Indicative schedule</span><b id="timelineOut">5–7 days</b></div></div>
+<p class="fine">Estimate excludes taxes, domain registration, paid third-party subscriptions, payment processing, and any work not listed above. Final quote follows discovery.</p>
+<a class="btn cyan" id="quoteBtn" href="mailto:daemonengineeringsolutions@gmail.com?subject=DAEMON%20STUDIO%20Project%20Inquiry">Prepare Project Inquiry ↗</a>
+</div></div></section>
+<section class="faq"><div class="container"><div class="section-head"><span class="eyebrow">Questions</span><h2>Before we start.</h2></div>
+<details><summary>Where does DAEMON STUDIO work?</summary><p>Based in the Waynesboro and Augusta, Georgia area, with remote project availability.</p></details>
+<details><summary>Are package prices final?</summary><p>They are starting prices. Final scope, deliverables, schedule, hosting, and payment milestones are confirmed in a written proposal.</p></details>
+<details><summary>Can you build healthcare or legal client portals?</summary><p>We can scope secure intake and portal workflows. Regulated-data projects require a separate compliance, vendor, hosting, and contractual review. No compliance status is implied by the package description.</p></details>
+<details><summary>Do you provide hosting?</summary><p>Managed Cloudflare-based hosting and maintenance can be included as an optional recurring service. Domain and third-party fees are separate unless specified.</p></details>
+</div></section>
 </main>
-
-<footer><div class="wrap"><span>© <span id="year">2026</span> Daemon Scout · A Daemon Engineering Solutions product</span><span>Prospect research. Clearer context. Better conversations.</span><a href="mailto:barry.ellison@comcast.net">Contact</a></div></footer>
-</body>
-</html>
+<footer><div class="container foot"><span>© <span id="year"></span> DAEMON STUDIO · A Daemon Engineering Solutions offering</span><span>Waynesboro · Augusta · Remote</span><a href="mailto:daemonengineeringsolutions@gmail.com">Contact the studio ↗</a></div></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const modes={
+contractor:{title:"Project size",unit:"sq ft",min:800,max:5000,step:100,value:2200,label:"Illustrative estimate range",note:"Example calculation only. Actual pricing depends on site conditions and provider scope.",tiers:["Standard","Enhanced","Premium"],rates:[3.6,4.4,7.2]},
+clinic:{title:"Number of members",unit:"members",min:1,max:6,step:1,value:3,label:"Illustrative monthly amount",note:"Hypothetical membership math only—not a clinical plan or provider quote.",tiers:["Basic","Plus","Premium"],rates:[39,65,115]},
+legal:{title:"Complexity level",unit:"of 10",min:1,max:10,step:1,value:4,label:"Illustrative flat-fee amount",note:"Illustrative service pricing only—not a legal or accounting fee quote.",tiers:["Review","Formation","Ongoing"],rates:[450,1250,2800]}
+};
+let mode="contractor";
+const slider=document.getElementById("scale"),tier=document.getElementById("tier");
+function updatePlayground(){
+const m=modes[mode],v=Number(slider.value),t=Number(tier.value);
+document.getElementById("sliderTitle").firstChild.textContent=m.title;
+document.getElementById("scaleVal").textContent=v.toLocaleString()+" "+m.unit;
+document.getElementById("resultLabel").textContent=m.label;
+document.getElementById("resultNote").textContent=m.note;
+let amount,display;
+if(mode==="contractor"){amount=Math.round(v*m.rates[t]);display="$"+amount.toLocaleString()+"–$"+Math.round(amount*1.18).toLocaleString();}
+else if(mode==="clinic"){amount=v*m.rates[t];display="$"+amount.toLocaleString()+"/mo";}
+else{amount=m.rates[t]+v*150;display="$"+amount.toLocaleString()+" flat";}
+document.getElementById("resultValue").textContent=display;
+}
+function setMode(key){
+mode=key;const m=modes[key];slider.min=m.min;slider.max=m.max;slider.step=m.step;slider.value=m.value;
+tier.innerHTML=m.tiers.map((x,i)=>'<option value="'+i+'" '+(i===1?'selected':'')+'>'+x+'</option>').join("");
+document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.ind===key));updatePlayground();
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.ind)));
+slider.addEventListener("input",updatePlayground);tier.addEventListener("change",updatePlayground);setMode("contractor");
+function updateQuote(){
+let total=1200,items=["Core custom website (up to 5 pages): $1,200"],app=false;
+const opts=[["optCalc",1000,"Interactive calculator",true],["optBooking",350,"Appointment booking and lead alerts",false],["optPortal",1200,"Customer portal / intake workflow",true],["optCopy",250,"Sales copywriting",false]];
+opts.forEach(([id,cost,label,isApp])=>{if(document.getElementById(id).checked){total+=cost;items.push(label+": +$"+cost.toLocaleString());if(isApp)app=true;}});
+const deposit=Math.round(total/2);
+document.getElementById("totalOut").textContent="$"+total.toLocaleString();
+document.getElementById("depositOut").textContent="$"+deposit.toLocaleString();
+document.getElementById("timelineOut").textContent=app?"7–14 days":"5–7 days";
+const subject=encodeURIComponent("DAEMON STUDIO Project Inquiry — $"+total.toLocaleString());
+const body=encodeURIComponent("Hello DAEMON STUDIO,\n\nI'd like to discuss a project with this preliminary scope:\n"+items.map(x=>"• "+x).join("\n")+"\n\nEstimated total: $"+total.toLocaleString()+"\nIllustrative deposit: $"+deposit.toLocaleString()+"\n\nBusiness name:\nWebsite / industry:\nProject goals:\nPreferred timeline:\nBest contact number:\n");
+document.getElementById("quoteBtn").href="mailto:daemonengineeringsolutions@gmail.com?subject="+subject+"&body="+body;
+}
+["optCalc","optBooking","optPortal","optCopy"].forEach(id=>document.getElementById(id).addEventListener("change",updateQuote));updateQuote();
+</script>
+</body></html>
