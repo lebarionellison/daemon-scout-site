@@ -408,14 +408,10 @@
     });
     setAnalytics("contractor");
 
+    const packageChoices = {"Starter Web Design":1,"Web + Quote App":2,"Custom Application":3};
     document.querySelectorAll("[data-package]").forEach(function(button) {
       button.addEventListener("click", function() {
-        document.getElementById("interest").selectedIndex = 0;
-        const value = button.dataset.package;
-        const select = document.getElementById("interest");
-        Array.from(select.options).forEach(function(option, index) {
-          if (option.text.toLowerCase().includes(value.toLowerCase().split(" ")[0])) select.selectedIndex = index;
-        });
+        document.getElementById("interest").selectedIndex = packageChoices[button.dataset.package] || 0;
       });
     });
 
